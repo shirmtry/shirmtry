@@ -656,7 +656,7 @@ What you get: a scoped plan with the trade-off written down before any code.
 <img src="https://raw.githubusercontent.com/shirmtry/shirmtry/output/github-contribution-grid-snake-dark.svg" alt="Contribution field" width="58%"/>
 
 <!-- AUTO:START -->
-<sub>Last auto-update: <b>2026-12-14 19:02 UTC</b> · <b>69</b> public repos · <b>0</b> stars · top language <b>HTML, TypeScript, Python</b> · <a href=".github/workflows/update-profile.yml">telemetry workflow</a></sub>
+<sub>Last auto-update: <b>2026-12-15 22:57 UTC</b> · <b>81</b> public repos · <b>0</b> stars · top language <b>HTML, Python, TypeScript</b> · <a href=".github/workflows/update-profile.yml">telemetry workflow</a></sub>
 <!-- AUTO:END -->
 
 <br/>
