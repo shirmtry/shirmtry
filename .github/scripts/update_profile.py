@@ -4,6 +4,7 @@
 import json
 import os
 import re
+import shutil
 import urllib.request
 from collections import Counter
 from datetime import datetime, timezone
@@ -65,4 +66,8 @@ def main() -> None:
 
 
 if __name__ == "__main__":
+    os.chdir(Path(__file__).resolve().parents[2])
+    # Keep the original standard-library implementation for hosts without Cargo.
+    if shutil.which("cargo"):
+        os.execvp("cargo", ["cargo", "run", "--locked", "--quiet", "--bin", "telemetry"])
     main()

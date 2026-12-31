@@ -1,0 +1,5 @@
+/target/
+/build-web
+/build-web.exe
+/build-web.pdb
+/.github/scripts/__pycache__/

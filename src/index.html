@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Block Blast 8x8</title>
+    <style>
+        :root {
+            --bg-color: #1a1a2e;
+            --grid-bg: #16213e;
+            --cell-bg: #0f3460;
+            --text-color: #e94560;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            user-select: none;
+            touch-action: none;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: var(--text-color);
+            margin: 0 0 10px 0;
+            font-size: 2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .score-board {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        /* Bàn chơi 8x8 */
+        #game-board {
+            display: grid;
+            grid-template-columns: repeat(8, 1fr);
+            grid-template-rows: repeat(8, 1fr);
+            gap: 2px;
+            background-color: var(--grid-bg);
+            padding: 4px;
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(233, 69, 96, 0.2);
+            width: 90vw;
+            max-width: 400px;
+            aspect-ratio: 1 / 1;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .cell {
+            background-color: var(--cell-bg);
+            border-radius: 4px;
+            transition: background-color 0.2s;
+        }
+
+        .cell.filled {
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+        }
+
+        /* Khu vực chứa các khối gạch */
+        #pieces-container {
+            display: flex;
+            justify-content: space-around;
+            width: 90vw;
+            max-width: 400px;
+            height: 120px;
+        }
+
+        .piece-slot {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 30%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            cursor: grab;
+        }
+
+        .piece-slot:active {
+            cursor: grabbing;
+        }
+
+        .piece-grid {
+            display: grid;
+            gap: 2px;
+        }
+
+        .piece-cell {
+            width: 20px;
+            height: 20px;
+            border-radius: 3px;
+            background-color: transparent;
+        }
+
+        .piece-cell.filled {
+            box-shadow: inset 0 0 5px rgba(0,0,0,0.5);
+        }
+
+        /* Hiệu ứng khi kéo thả */
+        .cell.preview {border: 2px solid white;}
+        .dragging-piece {
+            position: fixed;
+            pointer-events: none;
+            z-index: 1000;
+            opacity: 0.8;
+            transform: scale(1.1);
+            transition: transform 0.1s;
+        }
+
+        /* Game Over Overlay */
+        #game-over {
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0, 0, 0, 0.85);
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+        }
+
+        #game-over h2 {
+            color: var(--text-color);
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        #game-over p {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+        }
+
+        button {
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            background-color: var(--text-color);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            background-color: #ff2e4d;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Block Blast</h1>
+        <div class="score-board">Score: <span id="score">0</span></div>
+    </div>
+
+    <div id="game-board"></div>
+
+    <div id="pieces-container">
+        <div class="piece-slot" id="slot-0"></div>
+        <div class="piece-slot" id="slot-1"></div>
+        <div class="piece-slot" id="slot-2"></div>
+    </div>
+
+    <div id="game-over">
+        <h2>GAME OVER</h2>
+        <p>Điểm của bạn: <span id="final-score">0</span></p>
+        <button id="restart">Chơi Lại</button>
+    </div>
+
+    <!-- RUST_APP -->
+</body>
+</html>

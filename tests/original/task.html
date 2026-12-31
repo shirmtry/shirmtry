@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HUY — IELTS Task Planner | 13–21/10/2026</title>
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--ink:#172033;--muted:#66758b;--line:#e1e8f0;--blue:#2457d6;--purple:#7445c8;--teal:#087f73;--orange:#a84b12}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:linear-gradient(130deg,#10244c,#2457d6 68%,#7445c8);color:#fff;padding:34px 20px}
+.wrap{max-width:1100px;margin:auto}h1{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15;margin:8px 0 10px}.sub{color:#e3eaff;max-width:750px;margin:0}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.75rem;font-weight:800;opacity:.8}
+main{max-width:1100px;margin:auto;padding:22px 18px 50px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stat,.day{background:var(--card);border:1px solid var(--line);border-radius:16px}.stat{padding:15px}.stat strong{display:block;font-size:1.35rem}.muted{color:var(--muted);font-size:.9rem}
+.toolbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:20px 0}.progress{flex:1;min-width:220px}.progressrow{display:flex;justify-content:space-between;font-size:.9rem;color:var(--muted);margin-bottom:6px}.track{height:9px;background:#dce5f1;border-radius:99px;overflow:hidden}.bar{height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--purple));transition:width .2s}
+button{background:white;border:1px solid var(--line);border-radius:10px;padding:9px 13px;font-weight:700;cursor:pointer;color:var(--ink)}button:hover{border-color:#8ca3c4}
+h2{font-size:1.25rem;margin:28px 0 12px}.days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.day{padding:18px;box-shadow:0 4px 16px #0f172a08}.dayhead{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:10px}.day h3{font-size:1.1rem;margin:0}.date{font-size:.82rem;color:var(--muted);margin-top:3px}.pill{white-space:nowrap;border-radius:999px;padding:4px 9px;font-size:.72rem;font-weight:800;background:#e0e7ff;color:#3730a3}.pill.shadow{background:#ede9fe;color:#5b21b6}.pill.write{background:#dbeafe;color:#1d4ed8}.pill.speak{background:#ccfbf1;color:#115e59}.pill.read{background:#ffedd5;color:#9a3412}.task{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid #f0f3f7;align-items:flex-start}.task:last-child{border-bottom:0}.task input{width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:var(--blue)}.task label{cursor:pointer}.task input:checked+label{color:#8792a3;text-decoration:line-through}.blocktitle{font-weight:800;margin:12px 0 4px}.notice{border-left:4px solid #f59e0b;background:#fff7ed;color:#7c2d12;border-radius:9px;padding:13px 15px;margin-top:18px}.off{color:var(--muted);font-style:italic;padding:8px 0}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:0 15px 28px}
+@media(max-width:720px){.stats{grid-template-columns:1fr}.days{grid-template-columns:1fr}}
+@media print{body{background:white}header{print-color-adjust:exact}.toolbar button{display:none}.day,.stat{box-shadow:none;break-inside:avoid}.days{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="eyebrow">Personal IELTS checklist · HUY</div><h1>Lịch học & task chi tiết</h1><p class="sub">Đọc từ file “English Study schedule (1).xlsx”, sheet “Schedule”, dòng HUY. Phạm vi: 13/10/2026–21/10/2026.</p></div></header>
+<main>
+<section class="stats">
+<div class="stat"><strong>9 ngày</strong><span class="muted">13–21 tháng 10 năm 2026</span></div>
+<div class="stat"><strong>4 bài</strong><span class="muted">Shadowing Exercise 16–19 trong giai đoạn này</span></div>
+<div class="stat"><strong>4 nhóm task</strong><span class="muted">Shadowing · Writing · Speaking · Reading/Vocab</span></div>
+</section>
+<div class="toolbar"><div class="progress"><div class="progressrow"><span>Tiến độ checklist</span><strong id="progressText">0%</strong></div><div class="track"><div class="bar" id="bar"></div></div></div><button id="reset">Bỏ chọn tất cả</button><button onclick="window.print()">In / lưu PDF</button></div>
+
+<h2>Lịch theo từng ngày</h2>
+<section class="days">
+<article class="day">
+<div class="dayhead"><div><h3>Thứ Ba · 13/10/2026</h3><div class="date">Tuần W30 (12/10–17/10)</div></div><span class="pill shadow">SHADOWING + TEST</span></div>
+<div class="blocktitle">Shadowing — Folder “HUY”, Exercise 16</div>
+<div class="task"><input id="a1" type="checkbox"><label for="a1">Hoàn thành Shadowing Exercise 16.</label></div>
+<div class="task"><input id="a2" type="checkbox"><label for="a2">Dịch tiếng Việt bài Shadowing Exercise 16.</label></div>
+<div class="blocktitle">7h — Test trực tiếp Writing Task 1, Đề 1</div>
+<div class="task"><input id="a3" type="checkbox"><label for="a3">Tham gia bài test Writing Task 1 Đề 1 lúc 7h theo lịch.</label></div>
+</article>
+
+<article class="day">
+<div class="dayhead"><div><h3>Thứ Tư · 14/10/2026</h3><div class="date">Tuần W30</div></div><span class="pill shadow">SHADOWING</span></div>
+<div class="blocktitle">Folder “HUY” — Exercise 17</div>
+<div class="task"><input id="a4" type="checkbox"><label for="a4">Hoàn thành Shadowing Exercise 17.</label></div>
+<div class="task"><input id="a5" type="checkbox"><label for="a5">Dịch tiếng Việt bài Shadowing Exercise 17.</label></div>
+</article>
+
+<article class="day">
+<div class="dayhead"><div><h3>Thứ Năm · 15/10/2026</h3><div class="date">Tuần W30</div></div><span class="pill write">WRITING TASK 1</span></div>
+<div class="blocktitle">Folder “IELTS” → “WRITING” · Sheet “Wri T2”</div>
+<div class="task"><input id="a6" type="checkbox"><label for="a6">Viết Writing Task 1 Đề 02 dựa trên dàn bài đã cung cấp sẵn.</label></div>
+<div class="task"><input id="a7" type="checkbox"><label for="a7">Quay video quá trình làm bài và chụp hình bài viết.</label></div>
+<div class="task"><input id="a8" type="checkbox"><label for="a8">Quay video dịch toàn bộ bài viết sang tiếng Việt.</label></div>
+<div class="task"><input id="a9" type="checkbox"><label for="a9">Quay video nói lại bản dịch tiếng Việt khi che mắt, không nhìn bài.</label></div>
+<div class="task"><input id="a10" type="checkbox"><label for="a10">Nộp report hằng ngày.</label></div>
+</article>
+
+<article class="day">
+<div class="dayhead"><div><h3>Thứ Sáu · 16/10/2026</h3><div class="date">Tuần W30</div></div><span class="pill shadow">SHADOWING</span></div>
+<div class="blocktitle">Folder “HUY” — Exercise 18</div>
+<div class="task"><input id="a11" type="checkbox"><label for="a11">Hoàn thành Shadowing Exercise 18.</label></div>
+<div class="task"><input id="a12" type="checkbox"><label for="a12">Dịch tiếng Việt bài Shadowing Exercise 18.</label></div>
+</article>
+
+<article class="day">
+<div class="dayhead"><div><h3>Thứ Bảy · 17/10/2026</h3><div class="date">Tuần W30</div></div><span class="pill speak">SPEAKING</span></div>
+<div class="blocktitle">Folder “Speaking” → PDF “SPEAKING”</div>
+<div class="task"><input id="a13" type="checkbox"><label for="a13">Làm yêu cầu Exercise 1.</label></div>
+<div class="task"><input id="a14" type="checkbox"><label for="a14">Viết bài text đạt mục tiêu tối thiểu Band 7.0.</label></div>
+<div class="task"><input id="a15" type="checkbox"><label for="a15">Nộp report hằng ngày.</label></div>
+</article>
+
+<article class="day">
+<div class="dayhead"><div><h3>Chủ Nhật · 18/10/2026</h3><div class="date">Ngoài khoảng tuần W30 được ghi trong sheet</div></div><span class="pill">CHƯA CÓ TASK</span></div>
+<p class="off">Trong sheet, tuần W30 ghi lịch từ 12/10 đến 17/10. Không thấy task HUY riêng cho ngày 18/10, nên trang này không tự gán bài tập cho ngày đó.</p>
+</article>
+
+<article class="day">
+<div class="dayhead"><div><h3>Thứ Hai · 19/10/2026</h3><div class="date">Tuần W31 (19/10–25/10)</div></div><span class="pill shadow">SHADOWING</span></div>
+<div class="blocktitle">Folder “HUY” — Exercise 19</div>
+<div class="task"><input id="a16" type="checkbox"><label for="a16">Hoàn thành Shadowing Exercise 19.</label></div>
+<div class="task"><input id="a17" type="checkbox"><label for="a17">Dịch tiếng Việt bài Shadowing Exercise 19.</label></div>
+</article>
+
+<article class="day">
+<div class="dayhead"><div><h3>Thứ Ba · 20/10/2026</h3><div class="date">Tuần W31</div></div><span class="pill speak">SPEAKING</span></div>
+<div class="blocktitle">Folder “Speaking” → PDF “SPEAKING”</div>
+<div class="task"><input id="a18" type="checkbox"><label for="a18">Làm yêu cầu Exercise 1.</label></div>
+<div class="task"><input id="a19" type="checkbox"><label for="a19">Viết bài text đạt mục tiêu tối thiểu Band 7.0.</label></div>
+<div class="task"><input id="a20" type="checkbox"><label for="a20">Nộp report hằng ngày.</label></div>
+</article>
+
+<article class="day">
+<div class="dayhead"><div><h3>Thứ Tư · 21/10/2026</h3><div class="date">Tuần W31</div></div><span class="pill write">WRITING TASK 2</span></div>
+<div class="blocktitle">Folder “IELTS” → “WRITING” · Sheet “Wri T2”</div>
+<div class="task"><input id="a21" type="checkbox"><label for="a21">Viết Writing Task 2 Đề 02 dựa trên dàn bài đã cung cấp sẵn.</label></div>
+<div class="task"><input id="a22" type="checkbox"><label for="a22">Quay video quá trình làm bài và chụp hình bài viết.</label></div>
+<div class="task"><input id="a23" type="checkbox"><label for="a23">Quay video dịch toàn bộ bài viết sang tiếng Việt.</label></div>
+<div class="task"><input id="a24" type="checkbox"><label for="a24">Quay video nói lại bản dịch tiếng Việt khi che mắt, không nhìn bài.</label></div>
+<div class="task"><input id="a25" type="checkbox"><label for="a25">Nộp report hằng ngày.</label></div>
+</article>
+</section>
+
+<h2>Ghi chú khi đối chiếu file Excel</h2>
+<div class="notice"><strong>Đã đọc task theo dòng HUY trong sheet “Schedule”.</strong> Ngày 13/10 có thêm ghi chú “7h TEST WRITING TASK 1 ĐỀ 1 TRỰC TIẾP” ngay trong ô Shadowing Exercise 16. Task ngày 15/10 được ghi là Writing Task 1 Đề 02 nhưng trỏ tới sheet “Wri T2”; mình giữ nguyên nội dung nguồn, không tự sửa tên sheet.</div>
+<div class="notice"><strong>Quy tắc Shadowing:</strong> Exercise 16, 17, 18 và 19 đều phải có bản dịch tiếng Việt. Mỗi task có thể tích riêng; trạng thái được lưu trong trình duyệt trên thiết bị hiện tại.</div>
+</main>
+<footer>HUY · Task planner 13–21/10/2026 · Tổng hợp từ file Excel người dùng cung cấp</footer>
+<script>
+const checks=[...document.querySelectorAll('input[type=checkbox]')];
+function update(){const done=checks.filter(x=>x.checked).length;const p=Math.round(done/checks.length*100);document.getElementById('progressText').textContent=`${p}% (${done}/${checks.length})`;document.getElementById('bar').style.width=p+'%'}
+checks.forEach(c=>{const v=localStorage.getItem('huy-task-'+c.id);if(v!==null)c.checked=v==='true';c.addEventListener('change',()=>{localStorage.setItem('huy-task-'+c.id,String(c.checked));update()})});
+document.getElementById('reset').addEventListener('click',()=>{checks.forEach(c=>{c.checked=false;localStorage.setItem('huy-task-'+c.id,'false')});update()});update();
+</script>
+</body></html>
